@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Glowing Engine Exhaust Flame -->
+    <path
+        android:pathData="M50,68 L54,84 L58,68 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="54"
+                android:startY="68"
+                android:endX="54"
+                android:endY="84"
+                android:type="linear">
+                <item android:color="#FFFF9800" android:offset="0.0" />
+                <item android:color="#00FF5722" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Main Spaceship Wings and Fuselage -->
+    <path
+        android:pathData="M54,26 L60,42 L78,72 L62,72 L54,64 L46,72 L30,72 L48,42 Z"
+        android:strokeWidth="1"
+        android:strokeColor="#EEFFFFFF">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="30"
+                android:startY="45"
+                android:endX="78"
+                android:endY="45"
+                android:type="linear">
+                <item android:color="#FFD1E4FF" android:offset="0.0" />
+                <item android:color="#FF8BA4C8" android:offset="0.5" />
+                <item android:color="#FF4C6A92" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Wingtip Laser Cannons -->
+    <path
+        android:fillColor="#FF66FFB2"
+        android:pathData="M27,62 L31,62 L29,72 L26,72 Z" />
+    <path
+        android:fillColor="#FF66FFB2"
+        android:pathData="M81,62 L77,62 L79,72 L82,72 Z" />
+
+    <!-- Glowing Neon Central Cockpit -->
+    <path
+        android:pathData="M54,36 C56,36 58,42 58,54 C58,58 56,60 54,60 C52,60 50,58 50,54 C50,42 52,36 54,36 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="54"
+                android:startY="36"
+                android:endX="54"
+                android:endY="60"
+                android:type="linear">
+                <item android:color="#FFEEFF66" android:offset="0.0" />
+                <item android:color="#FFFF9800" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    
+    <!-- Reflections and sleek finishing layer -->
+    <path
+        android:fillColor="#4DFFFFFF"
+        android:pathData="M54,26 L54,64 L46,72 L50,42 Z" />
+
+</vector>

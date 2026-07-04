@@ -1,0 +1,6 @@
+{
+  "name": "Galaxy War",
+  "description": "An epic mobile space war game with custom controls, multiple difficulty levels, pilot selection, and direct sound effects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
